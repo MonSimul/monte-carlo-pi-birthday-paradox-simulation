@@ -1,0 +1,51 @@
+README.md
+  s_377e02bbb332ff::t_35af709c44994b 1-54
+archery.py
+  s_377e02bbb332ff::t_f02bb54fbcf849 1-148
+archery_results.json
+  s_377e02bbb332ff::t_2f776fd5fe11f2 1-403
+birthday.py
+  s_377e02bbb332ff::t_1457baeb9dfa99 1-123
+birthday_results.json
+  s_377e02bbb332ff::t_3a02bd7c2f7983 1-412
+bonus_results.json
+  s_377e02bbb332ff::t_b36cfd3ab90d72 1-505
+pyproject.toml
+  s_377e02bbb332ff::t_af1d9f766a40d9 1-10
+the-vis/birthday.py
+  s_377e02bbb332ff::t_e9b6429bc904b5 1-406
+the-vis/nc2.py
+  s_377e02bbb332ff::t_9e356a5c8b2faf 1-201
+the-vis/notation.py
+  s_377e02bbb332ff::t_00b62d044ede33 1-78
+the-vis/pairs_shortcut.py
+  s_377e02bbb332ff::t_025c81496595fc 1-143
+the-vis/pigeonhole.py
+  s_377e02bbb332ff::t_e338fa307d4b9e 1-112
+the-vis/standard_error.py
+  s_377e02bbb332ff::t_084223d3b3f772 1-169
+the-vis/vis_style.py
+  s_377e02bbb332ff::t_1c108a8393f8ea 1-105
+the-vis/why_196.py
+  s_377e02bbb332ff::t_b67a4172902f79 1-124
+tools/make_excel.py
+  s_377e02bbb332ff::t_5e56b1219b1907 1-484
+tools/make_figures.py
+  s_377e02bbb332ff::t_0690821d46f506 1-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e66b37081500b27f8711f61c7a409663bff57af",
+  "prompts": {},
+  "sessions": {
+    "s_377e02bbb332ff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5525f05c-e5d0-4d26-9215-90364165f0a4",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
